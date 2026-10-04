@@ -62,7 +62,7 @@ class AccountBudgetPost(models.Model):
 class CrossoveredBudget(models.Model):
     _name = "crossovered.budget"
     _description = "Budget"
-    _inherit = ["mail.thread"]
+    _inherit = "mail.thread"
 
     name = fields.Char(string="Budget Name", required=True)
     creating_user_id = fields.Many2one(
@@ -157,9 +157,6 @@ class CrossoveredBudgetLines(models.Model):
     _name = "crossovered.budget.lines"
     _description = "Budget Line"
 
-    display_name = fields.Char(
-        compute="_compute_display_name_budget",
-    )
     crossovered_budget_id = fields.Many2one(
         comodel_name="crossovered.budget",
         string="Budget",
@@ -182,13 +179,15 @@ class CrossoveredBudgetLines(models.Model):
         related="crossovered_budget_id.company_id", store=True, readonly=True
     )
 
-    @api.depends("general_budget_id", "crossovered_budget_id")
-    def _compute_display_name_budget(self):
+    @api.depends("general_budget_id.name", "crossovered_budget_id.name")
+    def _compute_display_name(self):
+        res = super()._compute_display_name()
         for line in self:
             if line.general_budget_id and line.crossovered_budget_id:
                 line.display_name = (
                     f"{line.crossovered_budget_id.name} - {line.general_budget_id.name}"
                 )
+        return res
 
     @api.depends(
         "general_budget_id.account_ids", "date_from", "date_to", "analytic_account_id"

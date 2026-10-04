@@ -201,7 +201,7 @@
                                         type="object"
                                         name="action_open_budget_entries"
                                         string="Details"
-                                        icon="fa-arrow-circle-o-right"
+                                        icon="arrow_circle_right"
                                     />
                                 </list>
                                 <form>
@@ -305,9 +305,15 @@
                             </div>
                             <div class="o_kanban_record_bottom">
                                 <div class="oe_kanban_bottom_left text-muted">
-                                        <i class="fa fa-clock-o" /> <t
-                                    t-esc="record.date_from.value"
-                                />-<t t-esc="record.date_to.value" />
+                                        <i
+                                    class="oi"
+                                    data-icon="schedule"
+                                    role="img"
+                                    aria-label="Period"
+                                    title="Period"
+                                /> <t t-out="record.date_from.value" />-<t
+                                    t-out="record.date_to.value"
+                                />
                                     </div>
                                 <div class="oe_kanban_bottom_right">
                                     <span class="pull-right">

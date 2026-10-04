@@ -16,7 +16,7 @@
                         <div class="mt16">
                             <button
                                 name="%(account_budget_oca.open_budget_post_form)d"
-                                icon="fa-arrow-right"
+                                icon="arrow_forward"
                                 type="action"
                                 string="Budgetary Positions"
                                 class="btn-link"
