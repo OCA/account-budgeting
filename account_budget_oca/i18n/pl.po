@@ -51,6 +51,8 @@ msgid "Accounts"
 msgstr "Konta"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__percentage
 msgid "Achievement"
 msgstr "Realizacja"
@@ -61,6 +63,8 @@ msgid "Action Needed"
 msgstr "Wymagane działanie"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model,name:account_budget_oca.model_account_analytic_account
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__analytic_account_id
 msgid "Analytic Account"
@@ -77,16 +81,21 @@ msgid "Attachment Count"
 msgstr "Liczba załączników"
 
 #. module: account_budget_oca
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_kanban
+msgid "Avatar"
+msgstr ""
+
+#. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model,name:account_budget_oca.model_crossovered_budget
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__crossovered_budget_id
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_tree
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_search
 msgid "Budget"
 msgstr "Budżet"
 
 #. module: account_budget_oca
-#: model:ir.actions.act_window,name:account_budget_oca.act_account_analytic_account_cb_lines
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_account_analytic_account_form_inherit_budget
 msgid "Budget Items"
 msgstr "Pozycje budżetu"
@@ -101,9 +110,6 @@ msgstr "Pozycja budżetu"
 #: model:ir.model.fields,field_description:account_budget_oca.field_account_budget_post__crossovered_budget_line_ids
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__crossovered_budget_line_ids
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_form
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_search
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_tree
 msgid "Budget Lines"
 msgstr "Pozycje budżetu"
 
@@ -114,11 +120,11 @@ msgid "Budget Name"
 msgstr "Nazwa budżetu"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model,name:account_budget_oca.model_account_budget_post
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__general_budget_id
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_budget_post_form
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_budget_post_search
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_budget_post_tree
 msgid "Budgetary Position"
 msgstr "Pozycja budżetowa"
 
@@ -134,6 +140,7 @@ msgstr "Pozycje budżetowe"
 #: model:ir.actions.act_window,name:account_budget_oca.act_crossovered_budget_view
 #: model:ir.ui.menu,name:account_budget_oca.menu_act_crossovered_budget_lines_view
 #: model:ir.ui.menu,name:account_budget_oca.menu_act_crossovered_budget_view
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.res_config_settings_view_form
 msgid "Budgets"
 msgstr "Budżety"
 
@@ -161,7 +168,7 @@ msgid "Cancel Budget"
 msgstr "Anuluj budżet"
 
 #. module: account_budget_oca
-#: selection:crossovered.budget,state:0
+#: model:ir.model.fields.selection,name:account_budget_oca.selection__crossovered_budget__state__cancel
 msgid "Cancelled"
 msgstr "Anulowano"
 
@@ -183,7 +190,7 @@ msgid "Confirm"
 msgstr "Potwierdź"
 
 #. module: account_budget_oca
-#: selection:crossovered.budget,state:0
+#: model:ir.model.fields.selection,name:account_budget_oca.selection__crossovered_budget__state__confirm
 msgid "Confirmed"
 msgstr "Potwierdzone"
 
@@ -202,6 +209,12 @@ msgid "Created on"
 msgstr "Data utworzenia"
 
 #. module: account_budget_oca
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
+msgid "Details"
+msgstr ""
+
+#. module: account_budget_oca
+#: model:ir.model.fields,field_description:account_budget_oca.field_account_analytic_account__display_name
 #: model:ir.model.fields,field_description:account_budget_oca.field_account_budget_post__display_name
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__display_name
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__display_name
@@ -209,13 +222,13 @@ msgid "Display Name"
 msgstr "Nazwa wyświetlana"
 
 #. module: account_budget_oca
-#: selection:crossovered.budget,state:0
+#: model:ir.model.fields.selection,name:account_budget_oca.selection__crossovered_budget__state__done
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
 msgid "Done"
 msgstr "Wykonano"
 
 #. module: account_budget_oca
-#: selection:crossovered.budget,state:0
+#: model:ir.model.fields.selection,name:account_budget_oca.selection__crossovered_budget__state__draft
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_search
 msgid "Draft"
 msgstr "Wersja robocza"
@@ -226,10 +239,18 @@ msgid "Draft Budgets"
 msgstr "Budżety w wersji roboczej"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__date_to
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__date_to
 msgid "End Date"
 msgstr "Data końcowa"
+
+#. module: account_budget_oca
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_tree
+msgid "Export xlsx"
+msgstr ""
 
 #. module: account_budget_oca
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_follower_ids
@@ -237,26 +258,22 @@ msgid "Followers"
 msgstr "Obserwujący"
 
 #. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_channel_ids
-msgid "Followers (Channels)"
-msgstr "Obserwatorzy (kanały)"
-
-#. module: account_budget_oca
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_partner_ids
 msgid "Followers (Partners)"
 msgstr "Obserwujący (kontrahenci)"
 
 #. module: account_budget_oca
+#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: account_budget_oca
+#: model:ir.model.fields,field_description:account_budget_oca.field_account_analytic_account__id
 #: model:ir.model.fields,field_description:account_budget_oca.field_account_budget_post__id
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__id
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__id
 msgid "ID"
 msgstr "ID"
-
-#. module: account_budget_oca
-#: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__message_unread
-msgid "If checked new messages require your attention."
-msgstr "Jeśli zaznaczone, nowe wiadomości wymagają Twojej uwagi."
 
 #. module: account_budget_oca
 #: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__message_needaction
@@ -275,13 +292,6 @@ msgid "Is Follower"
 msgstr "Jest obserwatorem"
 
 #. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_account_budget_post____last_update
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget____last_update
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines____last_update
-msgid "Last Modified on"
-msgstr "Data ostatniej modyfikacji"
-
-#. module: account_budget_oca
 #: model:ir.model.fields,field_description:account_budget_oca.field_account_budget_post__write_uid
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__write_uid
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__write_uid
@@ -296,9 +306,9 @@ msgid "Last Updated on"
 msgstr "Data ostatniej aktualizacji"
 
 #. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_main_attachment_id
-msgid "Main Attachment"
-msgstr "Główny załącznik"
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.res_config_settings_view_form
+msgid "Manage account budgeting"
+msgstr ""
 
 #. module: account_budget_oca
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_has_error
@@ -322,23 +332,18 @@ msgstr "Liczba akcji"
 
 #. module: account_budget_oca
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_has_error_counter
-msgid "Number of error"
-msgstr "Liczba błędów"
+msgid "Number of errors"
+msgstr ""
 
 #. module: account_budget_oca
 #: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__message_needaction_counter
-msgid "Number of messages which requires an action"
-msgstr "Liczba wiadomości wymagających akcji"
+msgid "Number of messages requiring action"
+msgstr ""
 
 #. module: account_budget_oca
 #: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__message_has_error_counter
 msgid "Number of messages with delivery error"
 msgstr "Liczba wiadomości z błędami przy doręczeniu"
-
-#. module: account_budget_oca
-#: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__message_unread_counter
-msgid "Number of unread messages"
-msgstr "Liczba nieprzeczytanych wiadomości"
 
 #. module: account_budget_oca
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__paid_date
@@ -351,15 +356,24 @@ msgid "Period"
 msgstr "Okres"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__planned_amount
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_account_analytic_account_form_inherit_budget
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_form
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_tree
 msgid "Planned Amount"
 msgstr "Planowana kwota"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__practical_amount
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_account_analytic_account_form_inherit_budget
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_form
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_tree
 msgid "Practical Amount"
 msgstr "Kwota rzeczywista"
 
@@ -374,6 +388,8 @@ msgid "Responsible"
 msgstr "Odpowiedzialny"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__date_from
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__date_from
 msgid "Start Date"
@@ -385,15 +401,19 @@ msgid "Status"
 msgstr "Status"
 
 #. module: account_budget_oca
-#: code:addons/account_budget_oca/models/account_budget.py:42
-#, python-format
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 msgid "The budget must have at least one account."
 msgstr "Budżet musi mieć co najmniej jedno konto."
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__theoretical_amount
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_account_analytic_account_form_inherit_budget
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_form
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_tree
 msgid "Theoretical Amount"
 msgstr "Kwota teoretyczna"
 
@@ -408,17 +428,7 @@ msgid "To Approve Budgets"
 msgstr "Budżety do zatwierdzenia"
 
 #. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_unread
-msgid "Unread Messages"
-msgstr "Nieprzeczytane wiadomości"
-
-#. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_unread_counter
-msgid "Unread Messages Counter"
-msgstr "Licznik nieprzeczytanych wiadomości"
-
-#. module: account_budget_oca
-#: selection:crossovered.budget,state:0
+#: model:ir.model.fields.selection,name:account_budget_oca.selection__crossovered_budget__state__validate
 msgid "Validated"
 msgstr "Zatwierdzone"
 
@@ -431,3 +441,30 @@ msgstr "Wiadomości"
 #: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__website_message_ids
 msgid "Website communication history"
 msgstr "Historia komunikacji"
+
+#~ msgid "Followers (Channels)"
+#~ msgstr "Obserwatorzy (kanały)"
+
+#~ msgid "If checked new messages require your attention."
+#~ msgstr "Jeśli zaznaczone, nowe wiadomości wymagają Twojej uwagi."
+
+#~ msgid "Last Modified on"
+#~ msgstr "Data ostatniej modyfikacji"
+
+#~ msgid "Main Attachment"
+#~ msgstr "Główny załącznik"
+
+#~ msgid "Number of error"
+#~ msgstr "Liczba błędów"
+
+#~ msgid "Number of messages which requires an action"
+#~ msgstr "Liczba wiadomości wymagających akcji"
+
+#~ msgid "Number of unread messages"
+#~ msgstr "Liczba nieprzeczytanych wiadomości"
+
+#~ msgid "Unread Messages"
+#~ msgstr "Nieprzeczytane wiadomości"
+
+#~ msgid "Unread Messages Counter"
+#~ msgstr "Licznik nieprzeczytanych wiadomości"
