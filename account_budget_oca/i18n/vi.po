@@ -48,6 +48,8 @@ msgid "Accounts"
 msgstr "Các tài khoản"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__percentage
 msgid "Achievement"
 msgstr "Thành tựu/Đạt được"
@@ -58,6 +60,8 @@ msgid "Action Needed"
 msgstr ""
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model,name:account_budget_oca.model_account_analytic_account
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__analytic_account_id
 msgid "Analytic Account"
@@ -74,16 +78,21 @@ msgid "Attachment Count"
 msgstr ""
 
 #. module: account_budget_oca
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_kanban
+msgid "Avatar"
+msgstr ""
+
+#. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model,name:account_budget_oca.model_crossovered_budget
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__crossovered_budget_id
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_tree
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_search
 msgid "Budget"
 msgstr "Ngân sách"
 
 #. module: account_budget_oca
-#: model:ir.actions.act_window,name:account_budget_oca.act_account_analytic_account_cb_lines
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_account_analytic_account_form_inherit_budget
 msgid "Budget Items"
 msgstr "Hạng mục Ngân sách"
@@ -98,9 +107,6 @@ msgstr "Chi tiết Ngân sách"
 #: model:ir.model.fields,field_description:account_budget_oca.field_account_budget_post__crossovered_budget_line_ids
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__crossovered_budget_line_ids
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_form
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_search
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_tree
 msgid "Budget Lines"
 msgstr "Chi tiết Ngân sách"
 
@@ -111,11 +117,11 @@ msgid "Budget Name"
 msgstr "Tên Ngân sách"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model,name:account_budget_oca.model_account_budget_post
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__general_budget_id
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_budget_post_form
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_budget_post_search
-#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_budget_post_tree
 msgid "Budgetary Position"
 msgstr "Dự thảo ngân sách"
 
@@ -131,6 +137,7 @@ msgstr "Dự thảo ngân sách"
 #: model:ir.actions.act_window,name:account_budget_oca.act_crossovered_budget_view
 #: model:ir.ui.menu,name:account_budget_oca.menu_act_crossovered_budget_lines_view
 #: model:ir.ui.menu,name:account_budget_oca.menu_act_crossovered_budget_view
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.res_config_settings_view_form
 msgid "Budgets"
 msgstr "Ngân sách"
 
@@ -158,7 +165,7 @@ msgid "Cancel Budget"
 msgstr "Huy Ngân sách"
 
 #. module: account_budget_oca
-#: selection:crossovered.budget,state:0
+#: model:ir.model.fields.selection,name:account_budget_oca.selection__crossovered_budget__state__cancel
 msgid "Cancelled"
 msgstr "Đã hủy"
 
@@ -180,7 +187,7 @@ msgid "Confirm"
 msgstr "Xác nhận"
 
 #. module: account_budget_oca
-#: selection:crossovered.budget,state:0
+#: model:ir.model.fields.selection,name:account_budget_oca.selection__crossovered_budget__state__confirm
 msgid "Confirmed"
 msgstr "Đã được xác nhận"
 
@@ -199,6 +206,12 @@ msgid "Created on"
 msgstr "Được tạo vào"
 
 #. module: account_budget_oca
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
+msgid "Details"
+msgstr ""
+
+#. module: account_budget_oca
+#: model:ir.model.fields,field_description:account_budget_oca.field_account_analytic_account__display_name
 #: model:ir.model.fields,field_description:account_budget_oca.field_account_budget_post__display_name
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__display_name
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__display_name
@@ -206,13 +219,13 @@ msgid "Display Name"
 msgstr "Tên hiển thị"
 
 #. module: account_budget_oca
-#: selection:crossovered.budget,state:0
+#: model:ir.model.fields.selection,name:account_budget_oca.selection__crossovered_budget__state__done
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
 msgid "Done"
 msgstr "Hoàn thành"
 
 #. module: account_budget_oca
-#: selection:crossovered.budget,state:0
+#: model:ir.model.fields.selection,name:account_budget_oca.selection__crossovered_budget__state__draft
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_search
 msgid "Draft"
 msgstr "Bản thảo"
@@ -223,19 +236,22 @@ msgid "Draft Budgets"
 msgstr "Ngân sách dự thảo"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__date_to
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__date_to
 msgid "End Date"
 msgstr "Ngày kết thúc"
 
 #. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_follower_ids
-msgid "Followers"
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_tree
+msgid "Export xlsx"
 msgstr ""
 
 #. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_channel_ids
-msgid "Followers (Channels)"
+#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_follower_ids
+msgid "Followers"
 msgstr ""
 
 #. module: account_budget_oca
@@ -244,16 +260,17 @@ msgid "Followers (Partners)"
 msgstr ""
 
 #. module: account_budget_oca
+#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: account_budget_oca
+#: model:ir.model.fields,field_description:account_budget_oca.field_account_analytic_account__id
 #: model:ir.model.fields,field_description:account_budget_oca.field_account_budget_post__id
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__id
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__id
 msgid "ID"
 msgstr "ID"
-
-#. module: account_budget_oca
-#: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__message_unread
-msgid "If checked new messages require your attention."
-msgstr ""
 
 #. module: account_budget_oca
 #: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__message_needaction
@@ -271,13 +288,6 @@ msgid "Is Follower"
 msgstr ""
 
 #. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_account_budget_post____last_update
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget____last_update
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines____last_update
-msgid "Last Modified on"
-msgstr "Sửa lần cuối"
-
-#. module: account_budget_oca
 #: model:ir.model.fields,field_description:account_budget_oca.field_account_budget_post__write_uid
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__write_uid
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__write_uid
@@ -292,8 +302,8 @@ msgid "Last Updated on"
 msgstr "Cập nhật lần cuối"
 
 #. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_main_attachment_id
-msgid "Main Attachment"
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.res_config_settings_view_form
+msgid "Manage account budgeting"
 msgstr ""
 
 #. module: account_budget_oca
@@ -318,22 +328,17 @@ msgstr ""
 
 #. module: account_budget_oca
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_has_error_counter
-msgid "Number of error"
+msgid "Number of errors"
 msgstr ""
 
 #. module: account_budget_oca
 #: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__message_needaction_counter
-msgid "Number of messages which requires an action"
+msgid "Number of messages requiring action"
 msgstr ""
 
 #. module: account_budget_oca
 #: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
-
-#. module: account_budget_oca
-#: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__message_unread_counter
-msgid "Number of unread messages"
 msgstr ""
 
 #. module: account_budget_oca
@@ -347,15 +352,24 @@ msgid "Period"
 msgstr "Chu kỳ"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__planned_amount
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_account_analytic_account_form_inherit_budget
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_form
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_tree
 msgid "Planned Amount"
 msgstr "Giá trị theo Kế hoạch"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__practical_amount
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_account_analytic_account_form_inherit_budget
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_form
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_tree
 msgid "Practical Amount"
 msgstr "Giá trị thực tế"
 
@@ -370,6 +384,8 @@ msgid "Responsible"
 msgstr "Người phụ trách"
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__date_from
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__date_from
 msgid "Start Date"
@@ -381,15 +397,19 @@ msgid "Status"
 msgstr "Tình trạng"
 
 #. module: account_budget_oca
-#: code:addons/account_budget_oca/models/account_budget.py:42
-#, python-format
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 msgid "The budget must have at least one account."
 msgstr "Ngân sách phải có ít nhất một tài khoản."
 
 #. module: account_budget_oca
+#. odoo-python
+#: code:addons/account_budget_oca/models/account_budget.py:0
 #: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget_lines__theoretical_amount
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.crossovered_budget_view_form
 #: model_terms:ir.ui.view,arch_db:account_budget_oca.view_account_analytic_account_form_inherit_budget
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_form
+#: model_terms:ir.ui.view,arch_db:account_budget_oca.view_crossovered_budget_line_tree
 msgid "Theoretical Amount"
 msgstr "Giá trị theo lý thuyết"
 
@@ -404,17 +424,7 @@ msgid "To Approve Budgets"
 msgstr "Chờ duyệt các Ngân sách"
 
 #. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_unread
-msgid "Unread Messages"
-msgstr ""
-
-#. module: account_budget_oca
-#: model:ir.model.fields,field_description:account_budget_oca.field_crossovered_budget__message_unread_counter
-msgid "Unread Messages Counter"
-msgstr ""
-
-#. module: account_budget_oca
-#: selection:crossovered.budget,state:0
+#: model:ir.model.fields.selection,name:account_budget_oca.selection__crossovered_budget__state__validate
 msgid "Validated"
 msgstr "Đã xác nhận"
 
@@ -427,3 +437,6 @@ msgstr ""
 #: model:ir.model.fields,help:account_budget_oca.field_crossovered_budget__website_message_ids
 msgid "Website communication history"
 msgstr ""
+
+#~ msgid "Last Modified on"
+#~ msgstr "Sửa lần cuối"
