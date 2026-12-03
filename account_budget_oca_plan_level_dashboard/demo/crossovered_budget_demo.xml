@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+    <!-- A budget of the current year on the demo plans of
+         account_analytic_plan_level: envelopes on the business lines, partly
+         identified on their sub plans and analytic accounts. -->
+    <record id="account_budget_post_revenue_demo" model="account.budget.post">
+        <field name="name">Plan Levels Revenue</field>
+        <field
+            name="account_ids"
+            eval="[Command.set([ref('account_analytic_plan_level.account_demo_revenue')])]"
+        />
+    </record>
+    <record id="account_budget_post_expenses_demo" model="account.budget.post">
+        <field name="name">Plan Levels Expenses</field>
+        <field
+            name="account_ids"
+            eval="[Command.set([ref('account_analytic_plan_level.account_demo_expenses')])]"
+        />
+    </record>
+
+    <record id="crossovered_budget_plan_levels_demo" model="crossovered.budget">
+        <field
+            name="name"
+            eval="'Plan Levels Budget ' + datetime.now().strftime('%Y')"
+        />
+        <field
+            name="date_from"
+            eval="datetime.today().replace(month=1, day=1).strftime('%Y-%m-%d')"
+        />
+        <field
+            name="date_to"
+            eval="datetime.today().replace(month=12, day=31).strftime('%Y-%m-%d')"
+        />
+        <field
+            name="crossovered_budget_line_ids"
+            eval="[
+                Command.create({
+                    'general_budget_id': ref('account_budget_oca_plan_level_dashboard.account_budget_post_' + position + '_demo'),
+                    analytic_field: ref('account_analytic_plan_level.' + xid),
+                    'date_from': datetime.today().replace(month=1, day=1).strftime('%Y-%m-%d'),
+                    'date_to': datetime.today().replace(month=12, day=31).strftime('%Y-%m-%d'),
+                    'planned_amount': amount,
+                })
+                for analytic_field, xid, position, amount in [
+                    ('analytic_plan_id', 'plan_services', 'revenue', 450000.0),
+                    ('analytic_plan_id', 'plan_services', 'expenses', -300000.0),
+                    ('analytic_plan_id', 'plan_consulting', 'revenue', 360000.0),
+                    ('analytic_plan_id', 'plan_public_sector', 'revenue', 150000.0),
+                    ('analytic_account_id', 'account_public_city_hall', 'revenue', 110000.0),
+                    ('analytic_account_id', 'account_impl_cooperative', 'revenue', 80000.0),
+                    ('analytic_plan_id', 'plan_products', 'revenue', 120000.0),
+                    ('analytic_plan_id', 'plan_products', 'expenses', -60000.0),
+                    ('analytic_plan_id', 'plan_structure', 'expenses', -75000.0),
+                ]
+            ]"
+        />
+    </record>
+</odoo>
