@@ -1,0 +1,387 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_budget_oca_plan_level_dashboard
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 18:11+0000\n"
+"PO-Revision-Date: 2026-11-28 18:11+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Achieved"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__actual_amount
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_list
+msgid "Actual"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__actual_expense
+msgid "Actual Expenses"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__actual_revenue
+msgid "Actual Revenue"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Actual expenses"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Actual result"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Actual revenue"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__account_id
+msgid "Analytic Account"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model,name:account_budget_oca_plan_level_dashboard.model_account_analytic_budget_report
+msgid "Analytic Budget vs Actual"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__analytic_plan_id
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_search
+msgid "Analytic Plan"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__analytic_plan_level_1_id
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_search
+msgid "Analytic Plan (Level 1)"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__analytic_plan_level_2_id
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_search
+msgid "Analytic Plan (Level 2)"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__analytic_plan_level_3_id
+msgid "Analytic Plan (Level 3)"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__analytic_plan_level_4_id
+msgid "Analytic Plan (Level 4)"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__analytic_plan_level_0_id
+msgid "Analytic Plan (Root)"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+#: model:ir.model,name:account_budget_oca_plan_level_dashboard.model_crossovered_budget
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__budget_id
+#: model:spreadsheet.dashboard,name:account_budget_oca_plan_level_dashboard.dashboard_analytic_budget
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_search
+msgid "Budget"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__budget_expense
+msgid "Budget Expenses"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__item
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_search
+msgid "Budget Item"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model,name:account_budget_oca_plan_level_dashboard.model_crossovered_budget_lines
+msgid "Budget Line"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__budget_revenue
+msgid "Budget Revenue"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Budget and actual by budgetary position"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Budget and actual by line"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Budget and actual by month"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model_terms:ir.actions.act_window,help:account_budget_oca_plan_level_dashboard.action_analytic_budget_report
+msgid ""
+"Budget and actual of every analytic plan and account, month by month. A "
+"budget on an analytic plan is an envelope: what is identified on its "
+"accounts and subplans is part of it, and the rest is pending to identify."
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Budget expenses"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Budget result"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Budget revenue"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.actions.act_window,name:account_budget_oca_plan_level_dashboard.action_analytic_budget_report
+#: model:ir.ui.menu,name:account_budget_oca_plan_level_dashboard.menu_analytic_budget_report
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_graph
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_list
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.crossovered_budget_view_form_budget_report
+msgid "Budget vs Actual"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model,name:account_budget_oca_plan_level_dashboard.model_account_budget_post
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__position_id
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_search
+msgid "Budgetary Position"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Budgetary position"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__budget_amount
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_list
+msgid "Budgeted"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_budget_oca_plan_level_dashboard/controllers/main.py:0
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Budgets"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid ""
+"Choose one budget in the Budget filter: the figures of several budgets add "
+"up."
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__company_id
+msgid "Company"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__date
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_search
+msgid "Date"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__deviation_amount
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_list
+msgid "Deviation"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Expense budget"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Expenses"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Expenses: "
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_search
+msgid "Group By"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__id
+msgid "ID"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Line"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_search
+msgid "Month"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model_terms:ir.actions.act_window,help:account_budget_oca_plan_level_dashboard.action_analytic_budget_report
+msgid "No budget yet"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Pending"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Pending expenses"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Pending revenue"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#: model:ir.model.fields,field_description:account_budget_oca_plan_level_dashboard.field_account_analytic_budget_report__is_pending
+#: model_terms:ir.ui.view,arch_db:account_budget_oca_plan_level_dashboard.account_analytic_budget_report_view_search
+msgid "Pending to Identify"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#. odoo-python
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+#: code:addons/account_budget_oca_plan_level_dashboard/models/account_analytic_budget_report.py:0
+msgid "Pending to identify"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Period"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Result"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Result budget"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Revenue"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Revenue budget"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Spent"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-python
+#: code:addons/account_budget_oca_plan_level_dashboard/models/crossovered_budget.py:0
+msgid ""
+"The budgetary positions of a budget cannot share accounts.\n"
+"\n"
+"Budget: %(budget)s\n"
+"Account: %(account)s\n"
+"Positions: %(first)s, %(second)s"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "Total"
+msgstr ""
+
+#. module: account_budget_oca_plan_level_dashboard
+#. odoo-javascript
+#: code:addons/account_budget_oca_plan_level_dashboard/data/files/budget_dashboard.json:0
+msgid "vs budget"
+msgstr ""

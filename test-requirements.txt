@@ -1,0 +1,3 @@
+odoo-addon-account_analytic_plan_level @ git+https://github.com/OCA/account-analytic.git@refs/pull/1026/head#subdirectory=account_analytic_plan_level
+odoo-addon-account_analytic_plan_level_xlsx @ git+https://github.com/OCA/account-analytic.git@refs/pull/1028/head#subdirectory=account_analytic_plan_level_xlsx
+odoo-addon-account_analytic_plan_level_dashboard @ git+https://github.com/OCA/account-analytic.git@refs/pull/1029/head#subdirectory=account_analytic_plan_level_dashboard
